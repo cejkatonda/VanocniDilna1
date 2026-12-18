@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vanoce", "Vanoce\Vanoce.csproj", "{FE2E0EDF-87F8-4228-A06A-0CAE82874498}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE2E0EDF-87F8-4228-A06A-0CAE82874498}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE2E0EDF-87F8-4228-A06A-0CAE82874498}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE2E0EDF-87F8-4228-A06A-0CAE82874498}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE2E0EDF-87F8-4228-A06A-0CAE82874498}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
