@@ -6,11 +6,17 @@ class Program
     static void NacteniDarku()
     {
         string input = "";
+        Console.WriteLine("Co nadeli jezisek?");
         do
-        {
+        { 
             input = Console.ReadLine();
-            darky.Add(input);
-        } while (input != null);
+            if (!string.IsNullOrWhiteSpace(input))
+            {
+                darky.Add(input);
+            }
+           
+            
+        } while (!string.IsNullOrWhiteSpace(input));
     }
 
     static void VypsaniDarku()
@@ -29,8 +35,7 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
-
-        Console.WriteLine("Co nadeli jezisek?");
+        
         NacteniDarku();
         VypsaniDarku();
     }
