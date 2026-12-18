@@ -5,12 +5,12 @@ class Program
     static List<string> darky = new List<string>();
     static void NacteniDarku()
     {
-        string input = Console.ReadLine();
-        while (input !=null)
+        string input = "";
+        do
         {
+            input = Console.ReadLine();
             darky.Add(input);
-        }
-        
+        } while (input != null);
     }
 
     static void VypsaniDarku()
