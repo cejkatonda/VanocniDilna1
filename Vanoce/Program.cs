@@ -3,10 +3,12 @@
 class Program
 {
     static List<string> darky = new List<string>();
+    private static List<double> ceny = new List<double>();
     static void NacteniDarku()
     {
         string input = "";
-        Console.WriteLine("Co nadeli jezisek?");
+        double cena = 0;
+        Console.WriteLine("Co nadeli jezisek a jaka bude cena?");
         do
         { 
             input = Console.ReadLine();
@@ -14,8 +16,6 @@ class Program
             {
                 darky.Add(input);
             }
-           
-            
         } while (!string.IsNullOrWhiteSpace(input));
     }
 
